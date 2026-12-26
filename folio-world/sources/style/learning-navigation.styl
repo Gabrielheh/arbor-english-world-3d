@@ -1,0 +1,43 @@
+
+.learning-guide-arrow
+    position absolute
+    z-index 50
+    width 46px
+    height 46px
+    display grid
+    place-items center
+    border 1px solid rgba(255, 226, 145, 0.95)
+    border-radius 50%
+    color #2b2414
+    background linear-gradient(145deg, #ffe58d, #f8b92e)
+    box-shadow 0 5px 24px rgba(255, 188, 45, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.8)
+    font-size 25px
+    line-height 1
+    pointer-events none
+    will-change left, top, transform
+    animation learning-guide-float 1.6s ease-in-out infinite
+
+    span
+        display block
+        transform translateX(1px)
+
+@keyframes learning-guide-float
+    0%, 100%
+        margin-top 0
+    50%
+        margin-top -5px
+
+/* The learning app replaces the old visitor/social portfolio sections. */
+.js-navigation-item[data-name='achievements'],
+.js-navigation-item[data-name='circuit'],
+.js-navigation-item[data-name='whispers'],
+.js-navigation-item[data-name='behindTheScene'],
+.js-preview.achievements-preview,
+.js-preview.circuit-preview,
+.js-preview.whispers-preview,
+.js-preview.behindTheScene-preview,
+.js-content.achievements-content,
+.js-content.circuit-content,
+.js-content.whispers-content,
+.js-content.behindTheScene-content
+    display none !important

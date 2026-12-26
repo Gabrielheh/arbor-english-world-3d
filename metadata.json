@@ -1,0 +1,6 @@
+{
+  "name": "Arbor — Inglês Progressivo",
+  "description": "Plataforma personalizada de aprendizado de inglês com diagnóstico adaptativo (A1–C2), exercícios de digitação com pronúncia letra por letra, revisão espaçada, listening, reading, writing e speaking em um ambiente natural 3D.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
